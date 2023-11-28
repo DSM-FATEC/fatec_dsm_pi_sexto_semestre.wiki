@@ -82,4 +82,6 @@ Acessibilidade e design universal: conceitos, desafios e perspectivas. São Paul
 
 [Semáforos Inteligentes: como funcionam e quais são os benefícios? - DGT](https://dgt.com.br/semaforos-inteligentes-como-funcionam-e-quais-sao-os-beneficios/#:~:text=Um%20sistema%20de%20sem%C3%A1foro%20inteligente,seguran%C3%A7a%20para%20motoristas%20e%20pedestres.) ;
 
-[Wayfindr - Accessible Indoor Audio Navigation](https://www.wayfindr.net) .
+[Wayfindr - Accessible Indoor Audio Navigation](https://www.wayfindr.net) ;
+
+[Símbolos Readme](https://dev.to/envoy_/150-badges-for-github-pnk) .
