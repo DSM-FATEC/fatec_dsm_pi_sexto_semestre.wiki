@@ -26,6 +26,8 @@
 
 Acessibilidade e design universal: conceitos, desafios e perspectivas. São Paulo: SENAC, 2016. FERNANDES, Simone ;
 
+[Tradutor para Braile](https://www.tradutorbraille.com.br/) ;
+
 [Apple. VoiceOver: Acessibilidade no iPhone, iPad e iPod touch Acessibilidade - Visão](https://www.apple.com/br/accessibility/iphone/vision/) ;
 
 [Cidades Inteligentes: o que são e suas vantagens](https://online.pucrs.br/blog/public/cidades-inteligentes-conceito-e-vantagens) ;
