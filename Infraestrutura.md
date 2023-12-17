@@ -9,4 +9,4 @@ Com os microsserviços tendo sua comunicação definida pelo diagrama:
 
 ## Comunicação
 
-![diagram-export-17-12-2023-09_54_00](https://github.com/DSM-FATEC/fatec_dsm_pi_sexto_semestre/assets/51335343/a3cbd248-0c65-49dc-ad7c-3df88998a837)
+![08](https://github.com/DSM-FATEC/fatec_dsm_pi_sexto_semestre/assets/51335343/79823acd-caf5-4446-b9db-0ab70f855747)
