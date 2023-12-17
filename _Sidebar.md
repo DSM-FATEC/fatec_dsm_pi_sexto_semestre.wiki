@@ -18,6 +18,4 @@
 
 [Banco de Dados](Banco_de_Dados)
 
-[Tech Stack](Tech_Stack)
-
 [Glossário e Bibliografia](Glossário_e_Bibliografia)  
