@@ -1,4 +1,4 @@
-Os requisitos funcionais ditam como os mircosserviços e os *frontends* se comportam em conjunto, cobrindo desde a sua comunicação até a seus processos e regras de negócio, definidos pelos seguintes diagramas:
+Os requisitos funcionais ditam como os [microsserviços e os *frontends*](https://github.com/DSM-FATEC/fatec_dsm_pi_sexto_semestre/wiki/Infraestrutura) se comportam em conjunto, definidos pelos seguintes casos de uso:
 
 ## Casos de uso do aplicativo
 
